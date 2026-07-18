@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#2d3748;
+}
+
+/* ==========================
+   LAYOUT
+========================== */
+
+.wrapper{
+    display:flex;
+    min-height:100vh;
+}
+
+.main-content{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    min-height:100vh;
+    padding:30px;
+    overflow-x:auto;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:260px;
+    height:100vh;
+
+    background:#1f2937;
+    color:white;
+
+    display:flex;
+    flex-direction:column;
+
+    overflow-y:auto;          /* INI YANG PENTING */
+    overflow-x:hidden;
+
+    box-shadow:5px 0 20px rgba(0,0,0,.15);
+}
+
+.logo{
+    padding:25px;
+    text-align:center;
+    background:#111827;
+    flex-shrink:0;
+}
+
+.logo i{
+    font-size:38px;
+    display:block;
+    margin-bottom:8px;
+}
+
+.logo span{
+    font-size:24px;
+    font-weight:700;
+}
+
+/* Menu */
+
+.sidebar ul{
+    list-style:none;
+    padding:15px;
+    flex:1;
+}
+
+.sidebar ul li{
+    margin-bottom:6px;
+}
+
+.sidebar ul li a{
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    padding:14px 18px;
+
+    color:#d1d5db;
+    text-decoration:none;
+
+    border-radius:12px;
+
+    transition:.3s;
+}
+
+.sidebar ul li a:hover{
+    background:#2563eb;
+    color:#fff;
+    transform:translateX(5px);
+}
+
+.sidebar ul li a i{
+    font-size:18px;
+    width:22px;
+    text-align:center;
+}
+
+/* ==========================
+   USER PANEL
+========================== */
+
+.user-panel{
+    padding:20px;
+    border-top:1px solid rgba(255,255,255,.1);
+
+    flex-shrink:0;
+
+    background:#111827;
+}
+
+.user-panel strong{
+    display:block;
+    margin-bottom:15px;
+}
+
+.user-panel button{
+    width:100%;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    background:#ef4444;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.user-panel button:hover{
+    background:#dc2626;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card{
+    border:none;
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.card-header{
+    font-weight:600;
+    padding:18px;
+}
+
+.card-body{
+    padding:20px;
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+.btn{
+    border-radius:12px;
+}
+
+/* ==========================
+   TABLE
+========================== */
+
+.table{
+    background:#fff;
+}
+
+.table thead{
+    background:#2563eb;
+    color:white;
+}
+
+.table tbody tr:hover{
+    background:#eef5ff;
+}
+
+/* ==========================
+   FORM
+========================== */
+
+.form-control,
+.form-select{
+    border-radius:12px;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+.sidebar::-webkit-scrollbar{
+    width:8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb{
+    background:#4b5563;
+    border-radius:20px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover{
+    background:#2563eb;
+}
+
+.sidebar::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width:992px){
+
+    .sidebar{
+        width:220px;
+    }
+
+    .main-content{
+        margin-left:220px;
+        width:calc(100% - 220px);
+    }
+
+}
+
+@media (max-width:768px){
+
+    .sidebar{
+        position:relative;
+        width:100%;
+        height:auto;
+    }
+
+    .main-content{
+        margin-left:0;
+        width:100%;
+    }
+
+}
+/* ===========================
+   TOPBAR
+=========================== */
+
+.topbar{
+
+    height:80px;
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:20px 30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.topbar-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.icon-btn{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#f3f4f6;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.icon-btn:hover{
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.profile-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.profile-box img{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+}
